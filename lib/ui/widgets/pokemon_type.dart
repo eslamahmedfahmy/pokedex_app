@@ -1,15 +1,15 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/domain/entities/pokemon_types.dart';
 import 'package:pokedex/ui/widgets/spacer.dart';
 
 class PokemonType extends StatelessWidget {
   const PokemonType(
     this.type, {
-    Key? key,
+    super.key,
     this.large = false,
     this.colored = false,
     this.extra = '',
-  }) : super(key: key);
+  });
 
   final PokemonTypes type;
   final String extra;
@@ -18,7 +18,7 @@ class PokemonType extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    var bgColor = Theme.of(context).colorScheme.background;
+    var bgColor = Theme.of(context).colorScheme.surface;
     return Material(
       color: Colors.transparent,
       child: Container(

@@ -1,12 +1,12 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/core/extensions/context.dart';
 import 'package:pokedex/ui/widgets/spacer.dart';
 
 class ItemCategory extends StatelessWidget {
   const ItemCategory(
     this.name, {
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   final String name;
 

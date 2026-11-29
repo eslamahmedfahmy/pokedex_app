@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:pokedex/domain/entities/item.dart';
 import 'package:pokedex/states/item/item_bloc.dart';
@@ -6,10 +6,9 @@ import 'package:pokedex/states/item/item_state.dart';
 
 class ItemStateSelector<T> extends BlocSelector<ItemBloc, ItemState, T> {
   ItemStateSelector({super.key, 
-    required T Function(ItemState) selector,
+    required super.selector,
     required Widget Function(T) builder,
   }) : super(
-          selector: selector,
           builder: (_, value) => builder(value),
         );
 }
@@ -66,4 +65,7 @@ class ItemSelectorState {
   @override
   bool operator ==(Object other) =>
       other is ItemSelectorState && item == other.item && selected == other.selected;
+
+  @override
+  int get hashCode => Object.hash(item, selected);
 }

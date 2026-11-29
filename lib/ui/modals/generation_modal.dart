@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/data/generations.dart';
 import 'package:pokedex/domain/entities/generation.dart';
 import 'package:pokedex/ui/screens/pokedex/widgets/generation_card.dart';

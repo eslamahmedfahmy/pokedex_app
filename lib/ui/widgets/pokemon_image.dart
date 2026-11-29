@@ -1,5 +1,5 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/images.dart';
 import 'package:pokedex/domain/entities/pokemon.dart';
 
@@ -14,14 +14,14 @@ class PokemonImage extends StatelessWidget {
   final Color? tintColor;
 
   const PokemonImage({
-    Key? key,
+    super.key,
     required this.pokemon,
     required this.size,
     this.padding = EdgeInsets.zero,
     this.useHero = true,
     this.placeholder = AppImages.bulbasaur,
     this.tintColor,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

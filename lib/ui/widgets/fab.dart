@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/colors.dart';
 
 class FabItemData {
@@ -12,11 +12,11 @@ class FabItemData {
 class FabItem extends StatelessWidget {
   final FabItemData item;
 
-  const FabItem(this.item, {Key? key}) : super(key: key);
+  const FabItem(this.item, {super.key});
 
   @override
   Widget build(BuildContext context) {
-    var bgColor = Theme.of(context).colorScheme.background;
+    var bgColor = Theme.of(context).colorScheme.surface;
     return MaterialButton(
       shape: const StadiumBorder(),
       padding: const EdgeInsets.fromLTRB(24, 8, 16, 8),

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/ui/screens/types/modal_draggable.dart';
 import 'package:pokedex/configs/types.dart';
 import 'colored_pokeball.dart';
@@ -7,10 +7,10 @@ import 'colored_pokeball.dart';
 
 class ModalSheet extends StatelessWidget {
   const ModalSheet({
-    Key? key,
+    super.key,
     required this.width,
     required this.index,
-  }) : super(key: key);
+  });
 
   final double width;
   final int index;

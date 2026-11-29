@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HeroText extends Hero {
   HeroText(String text, {super.key, TextStyle? style, String? tag, Key? textKey})
