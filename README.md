@@ -1,5 +1,7 @@
 # Flutter Pokedex
 
+[![Flutter CI](https://github.com/eslamahmedfahmy/pokedex_app/actions/workflows/flutter.yml/badge.svg)](https://github.com/eslamahmedfahmy/pokedex_app/actions/workflows/flutter.yml)
+
 An animated Pokedex built with Flutter and Clean Architecture. Browse Pokemon by generation, view stats, evolutions and details, with offline caching.
 
 ## Screenshots
@@ -56,6 +58,15 @@ git clone https://github.com/eslamahmedfahmy/pokedex_app.git
 cd pokedex_app
 flutter pub get
 flutter run
+```
+
+## Development
+
+CI runs on every pull request and on pushes to `main`: `flutter analyze`, `flutter test` and a release web build. To run the same checks locally:
+
+```bash
+flutter analyze
+flutter test
 ```
 
 ## Credits
