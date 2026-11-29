@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/images.dart';
 import 'package:pokedex/domain/entities/pokemon.dart';
 import 'package:pokedex/ui/widgets/pokemon_image.dart';
@@ -105,7 +105,7 @@ class PokemonCard extends StatelessWidget {
 class _CardContent extends StatelessWidget {
   final Pokemon pokemon;
 
-  const _CardContent(this.pokemon, {Key? key}) : super(key: key);
+  const _CardContent(this.pokemon);
 
   @override
   Widget build(BuildContext context) {
@@ -125,7 +125,7 @@ class _CardContent extends StatelessWidget {
                   fontSize: 14,
                   height: 0.7,
                   fontWeight: FontWeight.bold,
-                  color: Theme.of(context).colorScheme.background,
+                  color: Theme.of(context).colorScheme.surface,
                 ),
               ),
             ),

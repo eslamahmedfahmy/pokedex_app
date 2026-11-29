@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/colors.dart';
 
 class ProgressBar extends StatelessWidget {

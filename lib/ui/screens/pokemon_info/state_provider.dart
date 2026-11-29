@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class PokemonInfoStateProvider extends InheritedWidget {
   final AnimationController slideController;
@@ -8,8 +8,8 @@ class PokemonInfoStateProvider extends InheritedWidget {
     super.key,
     required this.slideController,
     required this.rotateController,
-    required Widget child,
-  }) : super(child: child);
+    required super.child,
+  });
 
   static PokemonInfoStateProvider of(BuildContext context) {
     final result = context.dependOnInheritedWidgetOfExactType<PokemonInfoStateProvider>();

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/routes.dart';
 import 'package:pokedex/utils/size.dart';
 
@@ -61,7 +61,7 @@ class MainSliverAppBar extends SliverAppBar {
               final dx = startX + endX - endX * percent;
 
               return Container(
-                color: Theme.of(context).colorScheme.background.withValues(alpha: 0.8 - percent * 0.8),
+                color: Theme.of(context).colorScheme.surface.withValues(alpha: 0.8 - percent * 0.8),
                 child: Stack(
                   fit: StackFit.expand,
                   children: <Widget>[
@@ -84,9 +84,8 @@ class MainSliverAppBar extends SliverAppBar {
 }
 
 class MainAppBar extends AppBar {
-  MainAppBar({super.key, Widget? title, IconData? rightIcon})
+  MainAppBar({super.key, super.title, IconData? rightIcon})
       : super(
-          title: title,
           backgroundColor: Colors.transparent,
           elevation: 0,
           leading: const IconButton(

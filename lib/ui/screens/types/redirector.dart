@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/colors.dart';
 import 'package:pokedex/configs/images.dart';
 import 'package:pokedex/core/utils.dart';
@@ -8,11 +8,11 @@ import 'package:pokedex/configs/types.dart';
 
 class Redirection extends StatelessWidget {
   const Redirection({
-    Key? key,
+    super.key,
     required this.index,
     required this.term,
     required this.func,
-  }) : super(key: key);
+  });
 
   final int index;
   final String term;

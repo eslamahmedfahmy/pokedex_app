@@ -1,1 +1,1 @@
-String getEnumValue(e) => e.toString().split('.').last;
+String getEnumValue(Object e) => e.toString().split('.').last;

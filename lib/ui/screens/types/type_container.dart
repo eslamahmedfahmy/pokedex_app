@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/colors.dart';
 import 'package:pokedex/configs/types.dart';
 import 'package:pokedex/core/utils.dart';
@@ -9,15 +9,14 @@ import 'bold_texts.dart';
 // The Class that is responsible for the type images
 class TypeDisplayContainer extends StatelessWidget {
   const TypeDisplayContainer(
-      {Key? key,
+      {super.key,
       required this.index,
       required this.path,
       required this.value,
       required this.width,
       required this.height,
       required this.typeList,
-      required this.j})
-      : super(key: key);
+      required this.j});
 
   final int index;
   final int? j;

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/colors.dart';
 
 class Modal extends StatelessWidget {
@@ -17,7 +17,7 @@ class Modal extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.only(top: 14),
       decoration: BoxDecoration(
-        color: Theme.of(context).colorScheme.background,
+        color: Theme.of(context).colorScheme.surface,
         borderRadius: const BorderRadius.only(
           topLeft: _borderRadius,
           topRight: _borderRadius,

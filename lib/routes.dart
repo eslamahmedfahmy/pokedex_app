@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/core/fade_page_route.dart';
 import 'package:pokedex/ui/screens/home/home.dart';
 import 'package:pokedex/ui/screens/items/items.dart';

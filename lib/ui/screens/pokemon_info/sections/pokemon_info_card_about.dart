@@ -1,9 +1,8 @@
 part of '../pokemon_info.dart';
 
 class _Label extends Text {
-  _Label(String text, bool isDark)
+  _Label(super.text, bool isDark)
       : super(
-          text,
           style: TextStyle(
             color: isDark ? AppColors.whiteGrey.withValues(alpha: 0.6) : AppColors.black.withValues(alpha: 0.6),
             height: 0.8,
@@ -16,10 +15,9 @@ class _ContentSection extends StatelessWidget {
   final List<Widget>? children;
 
   const _ContentSection({
-    Key? key,
     required this.label,
     this.children,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -108,7 +106,7 @@ class _PokemonAbout extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(12),
-        color: Theme.of(context).colorScheme.background,
+        color: Theme.of(context).colorScheme.surface,
         boxShadow: [
           BoxShadow(
             color: Colors.black.withValues(alpha: 0.12),

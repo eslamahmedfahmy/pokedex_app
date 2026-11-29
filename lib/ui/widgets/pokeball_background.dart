@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:pokedex/configs/colors.dart';
 import 'package:pokedex/configs/images.dart';
@@ -13,10 +13,10 @@ class PokeballBackground extends StatelessWidget {
   final Widget? floatingActionButton;
 
   const PokeballBackground({
-    Key? key,
+    super.key,
     required this.child,
     this.floatingActionButton,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

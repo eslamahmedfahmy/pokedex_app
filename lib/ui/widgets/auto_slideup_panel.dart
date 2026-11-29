@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:sliding_up_panel/sliding_up_panel.dart';
 
 class AutoSlideUpPanel extends StatefulWidget {
@@ -8,12 +8,12 @@ class AutoSlideUpPanel extends StatefulWidget {
   final void Function(double)? onPanelSlide;
 
   const AutoSlideUpPanel({
-    Key? key,
+    super.key,
     required this.minHeight,
     required this.maxHeight,
     required this.child,
     this.onPanelSlide,
-  }) : super(key: key);
+  });
 
   @override
   State<AutoSlideUpPanel> createState() => _PokemonInfoCardState();

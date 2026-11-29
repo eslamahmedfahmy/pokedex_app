@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/configs/colors.dart';
 
 import 'fonts.dart';
@@ -78,6 +78,6 @@ class Themings {
     ),
     scaffoldBackgroundColor: AppColors.lightGrey,
     colorScheme: ColorScheme.fromSwatch(primarySwatch: Colors.blue)
-        .copyWith(background: AppColors.whiteGrey),
+        .copyWith(surface: AppColors.whiteGrey),
   );
 }

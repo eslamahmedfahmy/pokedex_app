@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/ui/widgets/spacer.dart';
 
 class KSearchBar extends StatelessWidget {
