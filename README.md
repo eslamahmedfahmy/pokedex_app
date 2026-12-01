@@ -62,7 +62,7 @@ flutter run
 
 ## Development
 
-CI runs on every pull request and on pushes to `main`: `flutter analyze`, `flutter test` and a release web build. To run the same checks locally:
+CI runs on every pull request and on pushes to `main`: `flutter analyze`, `flutter test` and a release web build and a debug APK build (the APK is uploaded as the `pokedex-debug-apk` artifact). To run the same checks locally:
 
 ```bash
 flutter analyze
