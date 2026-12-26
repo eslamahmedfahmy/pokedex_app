@@ -32,7 +32,6 @@ class PokeballBackground extends StatelessWidget {
     var themeCubit = BlocProvider.of<ThemeCubit>(context, listen: true);
     var isDark = themeCubit.isDark;
     return Scaffold(
-      // backgroundColor: Colors.white,
       body: Stack(
         fit: StackFit.expand,
         children: [

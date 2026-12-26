@@ -6,7 +6,6 @@ const double mainAppbarPadding = 28;
 
 class MainSliverAppBar extends SliverAppBar {
   static const TextStyle _textStyle = TextStyle(
-    // color: Colors.black,
     fontWeight: FontWeight.bold,
     fontSize: kToolbarHeight / 3,
     height: 1,

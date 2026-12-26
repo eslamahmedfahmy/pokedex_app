@@ -39,7 +39,6 @@ class _PokemonGridState extends State<_PokemonGrid> {
     final thresholdReached = innerController.position.extentAfter < _endReachedThreshold;
 
     if (thresholdReached) {
-      // Load more!
       pokemonBloc.add(PokemonLoadMoreStarted());
     }
   }

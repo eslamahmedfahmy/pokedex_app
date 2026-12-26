@@ -14,7 +14,6 @@ import 'package:pokedex/ui/screens/types/type_container.dart';
 import 'package:pokedex/ui/screens/types/type_entities/widget_list.dart';
 import 'package:pokedex/ui/widgets/pokemon_card.dart';
 
-// Class responsible for creating the list present in the modal page consisting of various effects related to the selected type
 class ModalContents extends StatefulWidget {
   const ModalContents({
     super.key,

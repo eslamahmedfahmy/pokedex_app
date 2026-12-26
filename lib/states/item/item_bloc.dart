@@ -18,7 +18,6 @@ class ItemBloc extends Bloc<ItemEvent, ItemState> {
       _onLoadMoreStarted,
       transformer: (events, mapper) => events.switchMap(mapper),
     );
-    // on<ItemSelectChanged>(_onSelectChanged);
   }
 
   void _onLoadStarted(ItemLoadStarted event, Emitter<ItemState> emit) async {
@@ -56,24 +55,8 @@ class ItemBloc extends Bloc<ItemEvent, ItemState> {
     }
   }
 
-  // void _onSelectChanged(ItemSelectChanged event, Emitter<ItemState> emit) async {
-  //   try {
-  //     final itemIndex = state.items.indexWhere(
-  //       (item) => item.number == event.pokemonId,
-  //     );
 
-  //     if (itemIndex < 0 || itemIndex >= state.pokemons.length) return;
 
-  //     final item = await _itemRepository.getPokemon(event.pokemonId);
 
-  //     if (pokemon == null) return;
 
-  //     emit(state.copyWith(
-  //       pokemons: state.pokemons..setAll(itemIndex, [pokemon]),
-  //       selectedPokemonIndex: itemIndex,
-  //     ));
-  //   } on Exception catch (e) {
-  //     emit(state.asLoadMoreFailure(e));
-  //   }
-  // }
 }

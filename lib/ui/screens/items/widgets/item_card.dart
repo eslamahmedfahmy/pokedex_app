@@ -51,7 +51,6 @@ class ItemCard extends StatelessWidget {
           imageUrl: item.image,
           width: itemSize,
           height: itemSize,
-          // imageRenderMethodForWeb: ImageRenderMethodForWeb.HtmlImage,
           useOldImageOnUrlChange: true,
           fit: BoxFit.contain,
           alignment: Alignment.bottomRight,

@@ -1,4 +1,3 @@
-// ignore_for_file: unnecessary_null_comparison
 
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -38,10 +37,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   void dispose() {
-    if (_scrollController != null) {
-      _scrollController.dispose();
-    }
-
+    _scrollController.dispose();
     super.dispose();
   }
 
@@ -51,7 +47,6 @@ class _HomeScreenState extends State<HomeScreen> {
     final offset = _scrollController.offset;
     final showTitle = offset > _HeaderCardContent.height - kToolbarHeight;
 
-    // Prevent unneccesary rebuild
     if (this.showTitle == showTitle) return;
 
     setState(() {
