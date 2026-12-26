@@ -75,4 +75,4 @@ Based on the open-source Flutter Pokedex by Pham Sy Hung (MIT License, see [LICE
 
 ## Author
 
-**Eslam Fahmy** · [LinkedIn](https://www.linkedin.com/in/eslam-ahmed-fahmy-340220202)
+**Eslam Fahmy** · [LinkedIn](https://www.linkedin.com/in/eslamfahmy1)
