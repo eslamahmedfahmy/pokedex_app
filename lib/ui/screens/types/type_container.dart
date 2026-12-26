@@ -6,7 +6,6 @@ import 'package:pokedex/ui/screens/types/type_entities/type_constants.dart';
 
 import 'bold_texts.dart';
 
-// The Class that is responsible for the type images
 class TypeDisplayContainer extends StatelessWidget {
   const TypeDisplayContainer(
       {super.key,

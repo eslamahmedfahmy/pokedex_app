@@ -15,13 +15,7 @@ class _HeaderCardContent extends StatelessWidget {
     return Container(
       clipBehavior: Clip.hardEdge,
       decoration: const BoxDecoration(
-        // color: Colors.white,
         borderRadius: BorderRadius.vertical(bottom: Radius.circular(10)),
-        // border: Border(
-        //   bottom: BorderSide(
-        //     color: Colors.white,
-        //   ),
-        // ),
       ),
       child: PokeballBackground(
         child: Column(
@@ -34,7 +28,6 @@ class _HeaderCardContent extends StatelessWidget {
                 alignment: Alignment.topLeft,
                 child: IconButton(
                     onPressed: () {
-                      // Function to toggle theme
                       themeCubit.toggleTheme();
                     },
                     padding: const EdgeInsets.only(

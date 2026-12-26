@@ -4,7 +4,6 @@ import 'package:pokedex/configs/images.dart';
 import 'package:pokedex/core/utils.dart';
 import 'package:pokedex/configs/types.dart';
 
-// Class responsible for creating the cards that redirects to other pages in the list view
 
 class Redirection extends StatelessWidget {
   const Redirection({

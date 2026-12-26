@@ -49,17 +49,6 @@ class _DottedDecoration extends StatelessWidget {
     );
   }
 
-  // const _DottedDecoration({
-  //   required Animation<double> animation,
-  // }) : super(
-  //         animation: animation,
-  //         child: const Image(
-  //           image: AppImages.dotted,
-  //           width: size.width,
-  //           height: size.height,
-  //           color: Colors.white30,
-  //         ),
-  //       );
 }
 
 class _BackgroundDecoration extends StatefulWidget {

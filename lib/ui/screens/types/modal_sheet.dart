@@ -3,7 +3,6 @@ import 'package:pokedex/ui/screens/types/modal_draggable.dart';
 import 'package:pokedex/configs/types.dart';
 import 'colored_pokeball.dart';
 
-// Class that is responsible for making the modal sheet appear when a type is clicked on
 
 class ModalSheet extends StatelessWidget {
   const ModalSheet({

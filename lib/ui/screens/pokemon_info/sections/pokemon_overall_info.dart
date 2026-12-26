@@ -112,7 +112,6 @@ class _PokemonOverallInfoState extends State<_PokemonOverallInfo> with TickerPro
 
   AppBar _buildAppBar() {
     return MainAppBar(
-      // A placeholder for easily calculate the translate of the pokemon name
       title: CurrentPokemonSelector((pokemon) {
         _calculatePokemonNamePosition();
 

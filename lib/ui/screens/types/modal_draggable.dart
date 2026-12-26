@@ -3,7 +3,6 @@ import 'package:pokedex/configs/colors.dart';
 import 'package:pokedex/configs/images.dart';
 import 'package:pokedex/ui/screens/types/modal_contents.dart';
 
-// Class responsible for generating the modal page when clicked on a type
 class ModalDraggable extends StatelessWidget {
   const ModalDraggable({
     super.key,

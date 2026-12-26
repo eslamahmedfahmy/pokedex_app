@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:pokedex/ui/screens/types/type_container.dart';
-// A class that is responsible for the pokeball kind of grids that contain types
 
 class CircularContainer extends StatelessWidget {
   const CircularContainer({

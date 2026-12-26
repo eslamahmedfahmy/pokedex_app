@@ -31,7 +31,6 @@ class KSearchBar extends StatelessWidget {
                 contentPadding: EdgeInsets.zero,
                 hintStyle: TextStyle(
                   fontSize: 14,
-                  // color: AppColors.grey,
                   height: 1,
                 ),
                 border: InputBorder.none,

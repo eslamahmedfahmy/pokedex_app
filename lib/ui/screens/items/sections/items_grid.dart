@@ -39,7 +39,6 @@ class _ItemGridState extends State<_ItemGrid> {
     final thresholdReached = innerController.position.extentAfter < _endReachedThreshold;
 
     if (thresholdReached) {
-      // Load more!
       itemBloc.add(ItemLoadMoreStarted());
     }
   }
@@ -104,7 +103,6 @@ class _ItemGridState extends State<_ItemGrid> {
                     return ItemCard(
                       item,
                       index: index,
-                      // onPress: () => _onItemPress(item),
                     );
                   });
                 },
